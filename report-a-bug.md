@@ -6,6 +6,8 @@ A useful bug report helps a maintainer see what happened and try to reproduce it
 
 Read the project's contributing guide and find its preferred support or issue tracker. Search existing open and closed issues for the same problem. If you find a match, add new information there only if the project welcomes it; otherwise follow its instructions.
 
+On GitHub, open the project's Issues tab and add a few distinctive words about the affected feature to the search box. Run the search, then check both Open and Closed results; switching tabs keeps the search terms. Try another phrase if needed. A similar title alone may not mean the same bug: compare the steps, versions and actual result, and read the discussion.
+
 If you suspect a security vulnerability, do not post the details in a public issue. Look for the project's security policy and use its private reporting channel.
 
 Try to reproduce the problem safely and record the exact steps, what you expected, what happened, and the relevant app and environment versions. If it happens only sometimes or you cannot repeat it, say so. Do not claim checks you have not made.
