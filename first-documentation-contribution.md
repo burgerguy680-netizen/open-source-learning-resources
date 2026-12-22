@@ -54,4 +54,8 @@ To update the proposal in the browser, find the head repository and branch shown
 
 Reply in the relevant review thread to say what you changed, or ask a specific question if the feedback is unclear. For example: "Updated the link text to match the destination and checked the preview." Follow the project's convention for resolving threads or requesting another review. If a check fails, open its details, report the specific failure and ask for help rather than claiming it passed.
 
+### If GitHub reports a merge conflict
+
+If GitHub reports a conflict, it cannot automatically combine the base and head branches; your pull request is not necessarily rejected. Read the conflicting changes and the project's instructions before acting. GitHub's browser editor can resolve some simple line conflicts, but it merges the entire base branch into the head branch. [GitHub Docs: Resolving a merge conflict on GitHub](https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/resolving-a-merge-conflict-on-github) explains the steps and when the command line is needed. If you are unsure which changes to keep, ask for help rather than discarding someone else's work. After resolving, recheck Files changed and any required checks.
+
 Want to practice the mechanics first? Try the GitHub Skills exercise linked from the [learning path](README.md). For suggestions to this collection, see [CONTRIBUTING.md](CONTRIBUTING.md).
