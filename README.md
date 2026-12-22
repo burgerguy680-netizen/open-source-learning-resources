@@ -1,41 +1,34 @@
 # Open-source learning resources
 
-A collection of resources for learning about and contributing to open source.
+A short path for beginners who want to understand GitHub and make a useful first open-source contribution. You do not need to code: documentation, translation, testing, and design can help too.
 
 ## Start here
 
-[Open Source Guides](https://opensource.guide/) — practical guidance on contributing to and maintaining projects.
+Follow these steps in order, or skip to what you need. The GitHub Skills exercise needs a GitHub account; the guides can be read without one.
 
-[GitHub Docs: Get started](https://docs.github.com/en/get-started) — learn the basics of GitHub.
+### 1. Understand what contributing means
 
-[Pro Git](https://git-scm.com/book/en/v2) — a free book about Git.
+Read [How to Contribute to Open Source](https://opensource.guide/how-to-contribute/) for ways to help, find a project, and communicate with maintainers. Pick a project you use or care about and identify one kind of contribution that interests you.
 
-[Choose a License](https://choosealicense.com/) — an introduction to open-source licenses.
+### 2. Practice GitHub safely
 
-## Contributing
+Try [GitHub Skills: Introduction to GitHub](https://github.com/skills/introduction-to-github). Its guided exercise introduces repositories, branches, commits, and pull requests in a practice repository. Complete the exercise before making changes to another project.
 
-Suggest a resource in an issue or pull request. Include a link and a short explanation of who it helps, and check that the link works.
-See [CONTRIBUTING.md](CONTRIBUTING.md) for how to suggest a resource or open a pull request.
+### 3. Find a useful task
 
-## A first-contribution path
+In your chosen project, read the README, contribution guide, and license. Look for a small issue or documentation improvement. Search open issues and pull requests to see whether it is already being addressed, and follow the project's process before starting.
 
-You can contribute documentation, translations, design, testing or code.
+### 4. Propose a focused change
 
-Start by reading a project's README, contribution guide and license. Look for a small issue and check whether someone is already working on it. Use the GitHub and Git resources above to practice branching and committing. Follow the project's instructions, make a focused change, explain it in a pull request, and respond constructively to review.
+Follow the project's instructions, make a small change on a branch, and run any relevant checks. In your pull request, explain what changed, why it helps, and how you checked it. Respond constructively to feedback; maintainers may ask for changes or decline a proposal.
 
-## Inclusive projects
+## Reference by goal
 
-[Accessibility Best Practices for Your Project](https://opensource.guide/accessibility-best-practices-for-your-project/) offers practical steps for making an open-source project usable by people with disabilities.
-
-## Practice: suggest a resource
-
-Try this small exercise in this repository. You can use GitHub's web editor; you do not need to write code.
-
-1. Choose a useful open-source learning resource. Check that the link works and that it is not already listed.
-2. Read CONTRIBUTING.md and search existing issues and pull requests for the same suggestion.
-3. Open README.md and select the pencil to edit it. GitHub may ask you to fork the repository. Add the link and a short description of who it helps.
-4. Preview the Markdown, check the link again, and commit the change to a branch. Open a pull request to propose that branch for review.
-5. Explain why the resource is useful in the pull request. Respond to feedback and update your branch if needed.
+- [GitHub Docs: Get started](https://docs.github.com/en/get-started) — explanations of GitHub basics.
+- [Pro Git](https://git-scm.com/book/en/v2) — a free book for learning Git in more depth.
+- [Choose a License](https://choosealicense.com/) — an introduction to open-source licenses.
+- [Accessibility Best Practices for Your Project](https://opensource.guide/accessibility-best-practices-for-your-project/) — practical steps for making projects more usable by people with disabilities.
+- [Open Source Guides](https://opensource.guide/) — more guidance on contributing to and maintaining projects.
 
 ## Terms you will see
 
@@ -44,3 +37,7 @@ Try this small exercise in this repository. You can use GitHub's web editor; you
 - **Branch:** a line of work where you can make changes separately.
 - **Commit:** a saved snapshot of changes, with a message describing them.
 - **Pull request:** a proposal to merge changes, where others can review and discuss them.
+
+## Contributing to this list
+
+Know a resource that fills a real gap, or found a broken link? Check that it is not already listed, then suggest it in an issue or pull request. Include the link and who it helps. See [CONTRIBUTING.md](CONTRIBUTING.md) for details.
