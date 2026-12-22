@@ -31,6 +31,7 @@ For a worked example, follow the [first documentation contribution guide](first-
 - [Choose a License](https://choosealicense.com/) — an introduction to open-source licenses.
 - [Accessibility Best Practices for Your Project](https://opensource.guide/accessibility-best-practices-for-your-project/) — practical steps for making projects more usable by people with disabilities.
 - [Open Source Guides](https://opensource.guide/) — more guidance on contributing to and maintaining projects.
+- [Mozilla Bug Writing Guidelines](https://bugzilla.mozilla.org/page.cgi?id=bug-writing.html) — examples of clear summaries, reproduction steps, and expected versus actual results. The workflow is Mozilla-specific; follow your project's reporting process.
 
 ## Terms you will see
 
