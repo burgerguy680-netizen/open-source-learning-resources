@@ -20,6 +20,12 @@ Make the focused edit and use Preview to check the rendered page. Choose Commit 
 
 Return to the original repository and open Pull requests, then New pull request. If needed, choose to compare across forks. Set the base to the original project's target branch and the head to your fork and the branch containing your change. Review the diff to make sure it contains only the intended edit. GitHub may also offer a Compare & pull request shortcut.
 
+### Read the diff
+
+A diff compares the proposed branch with the base. In Files changed, a minus line shows what is removed and a plus line shows what is added; nearby unchanged lines provide context. For this fictional link fix, `- [Install](old-guide.md)` followed by `+ [Install](install.md)` means the link text stays the same while its destination changes. The example filenames are placeholders, not verified links.
+
+Check the file names and every changed line against your goal, then preview the Markdown and open the actual replacement link. If the diff also deletes a setup paragraph you did not mean to remove, restore it before submitting. If you cannot explain a change, investigate it or ask for help instead of submitting it.
+
 ## 4. Describe and check your proposal
 
 Use the project's pull request template if it has one. Explain what changed, why it helps and what you checked. Link the relevant issue if there is one. A fictional example might look like this, but replace it with your real observations:
