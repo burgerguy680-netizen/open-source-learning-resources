@@ -12,6 +12,12 @@ For example, imagine an installation guide links to a page that no longer exists
 
 Keep the scope small: in this example, update the single link and any description that would otherwise be misleading. Record what you observed and how you checked the replacement. If you cannot verify the right destination, report the problem instead of guessing. Follow the project's instructions for reporting it.
 
+### Practice with a Markdown link
+
+Many documentation files use Markdown. In `[Install](old-guide.md)`, the text in square brackets is the visible label; the text in parentheses is the destination. The filenames are fictional. Try changing only the destination to `install.md` without changing the label. Your result should be `[Install](install.md)`. For a real edit, verify the replacement and preview the rendered link.
+
+For more on links and other formatting, see [GitHub Docs: Basic writing and formatting syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax).
+
 ## 3. Edit and propose it on GitHub
 
 Open the relevant file in the original repository and choose the pencil icon to edit. If you do not have write access, GitHub will offer to create a fork: your own copy of the repository. A change in your fork does not change the original project.
