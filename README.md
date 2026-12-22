@@ -18,6 +18,8 @@ Try [GitHub Skills: Introduction to GitHub](https://github.com/skills/introducti
 
 In your chosen project, read the README, contribution guide, and license. Look for a small issue or documentation improvement. Search open issues and pull requests to see whether it is already being addressed, and follow the project's process before starting.
 
+Use [Find a first task worth doing](find-a-first-task.md) to compare candidates and check whether a task is a good fit.
+
 ### 4. Propose a focused change
 
 Follow the project's instructions, make a small change on a branch, and run any relevant checks. In your pull request, explain what changed, why it helps, and how you checked it. Respond constructively to feedback; maintainers may ask for changes or decline a proposal.
