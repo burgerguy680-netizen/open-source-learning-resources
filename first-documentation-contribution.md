@@ -38,4 +38,8 @@ Only claim checks you actually performed. Run any checks required by the project
 
 Maintainers may request changes, ask questions, or decline the proposal. Reply respectfully and make requested edits if you agree. Further commits to the same branch normally appear in the existing pull request; you do not need a new one. If a check fails, read its output and ask for help with the specific failure if needed.
 
+To update the proposal in the browser, find the head repository and branch shown near the top of the pull request (for example, `yourname:fix-link`). Open that repository, select that branch from its branch menu, open the file and choose the pencil. Preview the revision, then commit it to the same branch, not a new one. Return to the pull request and check its commits and Files changed. If the update is missing, check that the repository and branch match the pull request's head.
+
+Reply in the relevant review thread to say what you changed, or ask a specific question if the feedback is unclear. For example: "Updated the link text to match the destination and checked the preview." Follow the project's convention for resolving threads or requesting another review. If a check fails, open its details, report the specific failure and ask for help rather than claiming it passed.
+
 Want to practice the mechanics first? Try the GitHub Skills exercise linked from the [learning path](README.md). For suggestions to this collection, see [CONTRIBUTING.md](CONTRIBUTING.md).
