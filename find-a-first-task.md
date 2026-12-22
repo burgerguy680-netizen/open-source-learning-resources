@@ -10,6 +10,8 @@ Pick a tool or community you already use, or a project you want to understand. R
 
 Search open issues and pull requests for a problem you understand. Labels such as "good first issue" can be a starting point, not a guarantee that a task is unclaimed or easy. Read the issue and recent comments, check assignees and linked pull requests, and follow the project's rules for claiming work. If someone is already working on it, choose another task or ask before duplicating their effort.
 
+On GitHub, open the project's Issues tab and use the Labels filter to look for "good first issue" or a topic such as "documentation", if the project uses those labels. You can also search for a word in the open issues list. If nothing matches, clear the filter; not every project labels tasks this way. If the project uses another tracker, follow its instructions instead.
+
 ## Check the fit
 
 Before starting, ask yourself: Can I explain the desired result? Is the scope small enough to finish? Do I know how to check the result, or what I need to learn? Are there prerequisites, permissions or unresolved design decisions? If something important is unclear, ask one specific question in the project's preferred place before investing a lot of time.
