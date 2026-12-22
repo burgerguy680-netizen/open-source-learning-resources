@@ -22,6 +22,8 @@ In your chosen project, read the README, contribution guide, and license. Look f
 
 Follow the project's instructions, make a small change on a branch, and run any relevant checks. In your pull request, explain what changed, why it helps, and how you checked it. Respond constructively to feedback; maintainers may ask for changes or decline a proposal.
 
+For a worked example, follow the [first documentation contribution guide](first-documentation-contribution.md).
+
 ## Reference by goal
 
 - [GitHub Docs: Get started](https://docs.github.com/en/get-started) — explanations of GitHub basics.
